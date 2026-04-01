@@ -4,7 +4,7 @@
 
 ## 在线游玩
 
-访问: `https://[你的用户名].github.io/tank-battle/tank-battle.html`
+访问: [`https://[你的用户名].github.io/tank-battle/tank-battle.html`](https://ajin-h.github.io/game/)
 
 ## 游戏特色
 
